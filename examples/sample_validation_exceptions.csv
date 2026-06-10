@@ -1,0 +1,5 @@
+exception_id,load_batch_id,source_snapshot_id,technical_header,exception_type,severity,example_message
+EX001,BATCH_2026_001,SNAP_004,inp_009,MissingMapping,High,Technical header does not exist in mapping control
+EX002,BATCH_2026_001,SNAP_005,inp_001,InvalidDimension,High,Required entity code is blank or not recognized
+EX003,BATCH_2026_001,SNAP_006,cal_001,ExcludedColumnAttemptedLoad,Medium,Calculation column is not allowed to flow into formal output
+EX004,BATCH_2026_001,SNAP_007,inp_002,NonNumericAmount,High,Amount value cannot be converted to a number

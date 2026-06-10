@@ -1,0 +1,21 @@
+flowchart LR
+    subgraph BusinessFacing[Business-facing surface]
+        A[Display label]
+        B[Editable planning amount]
+    end
+
+    subgraph GovernedBoundary[Governed boundary]
+        C[Technical header]
+        D[Mapping row]
+        E[Load rule]
+        F[Validation status]
+    end
+
+    subgraph Consumption[Consumption layer]
+        G[Normalized fact]
+        H[Reporting view]
+    end
+
+    A --> C
+    B --> C
+    C --> D --> E --> F --> G --> H

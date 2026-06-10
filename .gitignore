@@ -1,0 +1,33 @@
+# Local briefs and private working material
+Backbone_Story-Telling_Board_Governed_planning_platform.md
+_prompt/
+_private/
+_archive/
+portfolio/
+
+# Local office, BI, and extract artifacts
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.pbix
+*.pbit
+*.parquet
+*.zip
+*.7z
+
+# Secrets and machine-specific files
+.env
+*.pem
+*.key
+*.pfx
+*credential*
+*credentials*
+*secret*
+*secrets*
+
+# Generated or temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

@@ -1,0 +1,5 @@
+source_snapshot_id,load_batch_id,entity_code,submitted_by_role,submitted_at_utc,template_version,validation_status
+SNAP_001,BATCH_2026_001,BU100,Business Contributor,2026-01-15T09:00:00Z,TEMPLATE_2026_01,Accepted
+SNAP_002,BATCH_2026_001,BU200,Business Contributor,2026-01-15T10:15:00Z,TEMPLATE_2026_01,Accepted
+SNAP_003,BATCH_2026_001,BU300,Business Contributor,2026-01-15T11:30:00Z,TEMPLATE_2026_01,AcceptedWithWarning
+SNAP_004,BATCH_2026_001,BU400,Business Contributor,2026-01-15T12:45:00Z,TEMPLATE_2026_00,Rejected

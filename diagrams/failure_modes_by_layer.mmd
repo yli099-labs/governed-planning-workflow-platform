@@ -1,0 +1,20 @@
+flowchart TB
+    subgraph Input[Input layer failure]
+        A1[Visible labels used as schema]
+        A2[Editable, reference, and calculation fields mixed]
+        A3[Cycle changes break downstream logic]
+    end
+
+    subgraph Transform[Ingestion and transformation failure]
+        B1[Manual consolidation]
+        B2[Wide volatile input]
+        B3[Unclear load behavior]
+    end
+
+    subgraph Reporting[Semantic and reporting failure]
+        C1[Reports repair raw input]
+        C2[Version definitions inconsistent]
+        C3[Manual reconciliation burden]
+    end
+
+    Input --> Transform --> Reporting
